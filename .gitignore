@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files and secrets
+**/.env*
+!**/.env.example
+
+# Framework/build output
+.next/
+**/.next/
+out/
+dist/
+build/
+coverage/
+
+# Runtime data
+server/uploads/
+server/logs/
+
+# Test output
+test-results/
+playwright-report/
+playwright/.cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

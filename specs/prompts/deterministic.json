@@ -1,0 +1,7 @@
+{
+  "matching": "Compare the candidate resume against the hiring specification and retrieved organizational context. Return only JSON.",
+  "interview": "Generate interview questions, coding tasks, and evaluation rubrics for this role. Return only JSON.",
+  "interview_question_template": "Explain your experience with {skill}.",
+  "coding_tasks": ["Build a focused feature for the required role and document your approach."],
+  "rubrics": ["Technical correctness", "Communication", "Problem solving"]
+}

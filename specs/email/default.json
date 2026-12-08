@@ -1,0 +1,8 @@
+{
+  "interview_subject": "Interview invitation",
+  "rejection_subject": "Application update",
+  "reminder_subject": "Reminder",
+  "interview_message": "Congratulations. Your application has progressed to an interview.",
+  "rejection_message": "Thank you for applying. We have updated your application status.",
+  "hold_message": "Thank you for applying. Your application is under review."
+}
