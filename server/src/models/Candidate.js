@@ -8,6 +8,7 @@ const candidateSchema = new mongoose.Schema({
   parsed_resume_json: { type: mongoose.Schema.Types.Mixed, default: {} },
   match_score: { type: Number, default: null },
   missing_skills: [{ type: String }],
+  screening_explanation: { type: mongoose.Schema.Types.Mixed, default: null },
   status: { type: String, enum: ["submitted", "processing", "shortlisted", "hold", "rejected", "interviewed"], default: "submitted" },
   job: { type: mongoose.Schema.Types.ObjectId, ref: "Job", required: true }
 }, { timestamps: true });

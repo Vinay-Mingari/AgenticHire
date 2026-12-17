@@ -1,6 +1,8 @@
 {
-  "resume_weight": 0.6,
-  "policy_weight": 0.4,
+  "policy_weight": 0.15,
+  "required_skills_weight": 0.6,
+  "preferred_skills_weight": 0.15,
+  "experience_weight": 0.1,
   "minimum_similarity": 0.75,
   "top_k": 5
 }

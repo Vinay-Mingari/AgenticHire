@@ -76,6 +76,7 @@ export async function startWorkflow(workflowId, afterApproval = false) {
           result = await matchCandidate(workflow.state.parsedResume || candidate.parsed_resume_json, job.hiring_spec_id);
           candidate.match_score = result.data.match_score;
           candidate.missing_skills = result.data.missing_skills;
+          candidate.screening_explanation = result.data.explanation;
           await candidate.save();
           workflow.state.match = result.data;
         } else if (agentName === "shortlisting_agent") {

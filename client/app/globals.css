@@ -15,3 +15,22 @@ input, textarea, select, button { font: inherit; }
 .nav { display: flex; gap: 18px; align-items: center; padding: 14px 24px; background: white; border-bottom: 1px solid #e2e8f0; }
 .nav a { color: #334155; text-decoration: none; }
 .status { display: inline-block; padding: 4px 8px; border-radius: 999px; background: #e0f2fe; font-size: 12px; }
+.candidate-card { display: grid; gap: 8px; text-align: left; color: inherit; cursor: pointer; }
+.candidate-card:hover, .candidate-card[aria-pressed="true"] { border-color: #2563eb; box-shadow: 0 0 0 2px #dbeafe; }
+.candidate-card h2, .candidate-card p { margin: 0; }
+.review-link { color: #1d4ed8; font-size: 14px; font-weight: 600; }
+.review-panel { margin-top: 24px; }
+.review-heading, .criterion-title { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.eyebrow { color: #475569; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+.review-note { border-left: 4px solid #2563eb; background: #eff6ff; padding: 12px; line-height: 1.5; }
+.criteria-list { display: grid; gap: 10px; }
+.criterion { border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; }
+.criterion blockquote { margin: 10px 0 0; color: #334155; line-height: 1.5; }
+.criterion-met { color: #166534; font-size: 13px; }
+.criterion-missing { color: #9a3412; font-size: 13px; }
+.muted { color: #64748b; font-size: 14px; }
+.score-breakdown { display: grid; gap: 8px; }
+.score-breakdown div { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid #e2e8f0; padding: 8px 0; }
+.score-breakdown dt { text-transform: capitalize; }
+.score-breakdown dd { margin: 0; font-weight: 600; }
+@media (max-width: 640px) { .review-heading, .criterion-title, .score-breakdown div { align-items: flex-start; flex-direction: column; } }
